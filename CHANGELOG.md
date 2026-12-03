@@ -2,6 +2,12 @@
 
 A tag `vX.Y.Z` publishes a GitHub release with the notes below.
 
+## v0.2.0
+
+- `loadBook`: HYPE L2 book from the HyperCore info API, fine levels plus aggregated depth.
+- `buildUpdate`, `signUpdate`: EIP-712 `PriceUpdate` (domain `Propium` / `1` / chain 99901 / vault) and ready-made swap `hookData`.
+- `recoverSigner`, `verifyUpdate`: check a signature off-chain and reject size tables the contract would refuse.
+
 ## v0.1.0
 
 - `walk`, `slipBps`, `merge`: fill a size against a HyperCore L2 book and measure hedge slippage.
