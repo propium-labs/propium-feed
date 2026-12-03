@@ -2,6 +2,11 @@
 
 A tag `vX.Y.Z` publishes a GitHub release with the notes below.
 
+## v0.3.0
+
+- `propium-feed` CLI: `book` prints the live slippage table, `check` verifies the public feed against the published signer, `sign <vault>` signs with `FEED_SIGNER_KEY` for self-hosting.
+- README with the endpoint, signer and library usage.
+
 ## v0.2.0
 
 - `loadBook`: HYPE L2 book from the HyperCore info API, fine levels plus aggregated depth.
