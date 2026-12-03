@@ -1,0 +1,21 @@
+{
+	"name": "propium-feed",
+	"version": "0.0.0",
+	"description": "Signed HYPE price feed for the Propium vault: HyperCore mid and hedge slippage by size, as an EIP-712 PriceUpdate.",
+	"type": "module",
+	"license": "MIT",
+	"repository": "github:propium-labs/propium-feed",
+	"engines": { "node": ">=22.18" },
+	"exports": { ".": "./src/index.ts" },
+	"scripts": {
+		"test": "node --test test/",
+		"typecheck": "tsc --noEmit"
+	},
+	"dependencies": {
+		"viem": "2.58.6"
+	},
+	"devDependencies": {
+		"@types/node": "24.10.1",
+		"typescript": "5.9.3"
+	}
+}
